@@ -5,6 +5,6 @@ To be able to import the transactions, the csv file should follow this pattern:
 
 The fields starting with `Exc` only apply to exchange transactions and they can be empty.  
 
-[Example](https://github.com/timefrancesco/portafolio/blob/master/template.csv)  
+[Download template](https://github.com/timefrancesco/portafolio/blob/master/template.csv)  
 
 The transactions will be imported in the current portfolio.
